@@ -1,0 +1,17 @@
+- What you will learn form this ?
+=> Image = Matrix Operation
+=> Convolution (Core of CNN's!)
+=> Edge Detection(Sobel Filter)
+=> Thresholding
+=> Perspective Transformation(optional Advance)
+=> Backtracking logic
+
+1) Load preprocessed Image
+2)Build convolution (Core numpy practice)
+3)Edge Detection(Sobel Filter)
+4)Thresholding (Lane Detection)
+5)Region of Interest (Automotive Insights)
+6)Lane detection simple Approach
+7)Visual overlay
+
+
